@@ -33,3 +33,19 @@
 14. respect des conditions du formulaire et ajout d'un nouveau produit
 ![img_20.png](img_20.png)
 ![img_21.png](img_21.png)
+15. création de la classe SecurityConfig pour configuration de la sécurité avec création d'utilisateur et mot de passe
+![img_22.png](img_22.png)
+16. ajout du bouton logout dans la bannière
+![Capture d'écran 2026-11-29 132332.png](../../../../../../../Pictures/Screenshots/Capture%20d%27%C3%A9cran%202026-11-29%20132332.png)
+17. restriction des actions pour users 
+![img_24.png](img_24.png)
+18. protection du bouton delete avec Post au lieu de Get
+![img_25.png](img_25.png)
+19. création d'une page login
+![img_26.png](img_26.png)
+20. redirection de la page logout vers login 
+![img_27.png](img_27.png)
+21. Amélioration du formulaire d'authentification 
+![Capture d'écran 2026-11-29 153414.png](../../../../../../../Pictures/Screenshots/Capture%20d%27%C3%A9cran%202026-11-29%20153414.png)
+définition des autorisations avec PreAuthorize
+22. ![img_28.png](img_28.png)
