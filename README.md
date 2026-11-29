@@ -1,5 +1,6 @@
 # Activit-Pratique-N-3--Spring-MVC-Thymeleaf
 1. création de la classe produit
+
 ![img_2.png](img_2.png)
 2. création des différents produit dans la base de données
 ![img_1.png](img_1.png)
